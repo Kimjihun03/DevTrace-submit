@@ -1,0 +1,64 @@
+.board {
+  display: grid;
+  gap: .9rem;
+  min-width: 0;
+  scroll-margin-top: 1.25rem;
+}
+
+.board > button { justify-self: start; }
+.board h2, .board h3, .board h4, .board p { margin: 0; }
+.board a { width: fit-content; }
+
+.filters, .meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .45rem .7rem;
+}
+
+.filters a, .board .secondary {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: .45rem .75rem;
+  border: 1px solid var(--line);
+  border-radius: .55rem;
+  background: transparent;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.filters a:hover, .filters a[aria-current], .board .secondary:not(:disabled):hover {
+  border-color: var(--accent);
+  background: var(--surface);
+  color: var(--accent);
+}
+
+.kind { display: inline-flex; align-items: center; gap: .35rem; font-weight: 600; }
+.kind svg { width: 1rem; height: 1rem; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+.meta, .comment time { color: var(--muted); font-size: .875rem; }
+.status { color: var(--accent); }
+
+.list { display: grid; gap: .6rem; margin: 0; padding: 0; list-style: none; }
+.card {
+  display: grid;
+  gap: .7rem;
+  padding: clamp(.8rem, 2.5vw, 1.2rem);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow-wrap: anywhere;
+}
+.title { font-weight: 700; }
+.prose { white-space: pre-wrap; overflow-wrap: anywhere; }
+.comment { display: grid; gap: .45rem; border-top: 1px solid var(--line); padding-block: .65rem; }
+.notice:empty { position: absolute; }
+
+.publicBoard .filters { flex-wrap: nowrap; overflow-x: auto; gap: 8px; padding: 3px 2px 8px; }
+.publicBoard .filters a { flex: none; white-space: nowrap; font-size: 13px; padding-inline: 11px; }
+.publicBoard .filters a[aria-current] { background: #243b2e; }
+.publicBoard .list { gap: 0; }
+.publicBoard .list .card { padding: 17px 0; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; background: transparent; }
+.publicBoard .title { color: var(--ink); font-size: 17px; }
+.publicBoard .kind { color: var(--accent); }
+.publicBoard .status { color: #e4b86b; }

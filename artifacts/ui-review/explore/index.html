@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DevTrace 프로젝트 탐색 화면 검토</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #111715; color: #edf4ef; font: 16px/1.55 system-ui, sans-serif; }
+  main { max-width: 1320px; margin: auto; padding: 32px 20px; }
+  a { color: #a6edbb; }
+  h1 { line-height: 1.2; }
+  h2 { margin-top: 34px; }
+  .screens { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 275px), 1fr)); gap: 16px; }
+  figure { margin: 0; min-width: 0; }
+  figcaption { padding-block: 6px; }
+  img { display: block; width: 100%; height: auto; border: 1px solid #34453d; border-radius: 8px; }
+  td, th { text-align: left; padding: 6px 0; }
+  td a { display: inline-block; margin-inline-end: 10px; }
+  td:first-child { padding-inline-end: 16px; }
+</style>
+<main>
+  <h1>프로젝트 탐색 화면 검토</h1>
+  <p><a href="http://localhost:3000/explore">로컬 탐색 화면 열기</a></p>
+  <h2>개발 Supabase의 실제 공개 프로젝트</h2>
+  <div class="screens">
+    <figure><figcaption>데스크톱 1440px</figcaption><a href="actual-desktop.png"><img src="actual-desktop.png" alt="실제 데스크톱 프로젝트 탐색 화면"></a></figure>
+    <figure><figcaption>태블릿 768px</figcaption><a href="actual-tablet.png"><img src="actual-tablet.png" alt="실제 태블릿 프로젝트 탐색 화면"></a></figure>
+    <figure><figcaption>모바일 375px</figcaption><a href="actual-mobile.png"><img src="actual-mobile.png" alt="실제 모바일 프로젝트 탐색 화면"></a></figure>
+  </div>
+  <h2>Playwright 검증 데이터</h2>
+  <table>
+    <thead><tr><th scope="col">화면</th><th scope="col">캡처</th></tr></thead>
+    <tbody>
+      <tr><td>1440px</td><td><a href="gallery-desktop.png">갤러리</a><a href="filtered-desktop.png">필터 적용</a><a href="empty-desktop.png">결과 없음</a></td></tr>
+      <tr><td>768px</td><td><a href="gallery-tablet.png">갤러리</a><a href="filtered-tablet.png">필터 적용</a><a href="empty-tablet.png">결과 없음</a></td></tr>
+      <tr><td>375px</td><td><a href="gallery-mobile.png">갤러리</a><a href="filtered-mobile.png">필터 적용</a><a href="empty-mobile.png">결과 없음</a></td></tr>
+    </tbody>
+  </table>
+</main>
+</html>

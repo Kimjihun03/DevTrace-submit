@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DevTrace 소유자 대시보드 검토</title>
+  <style>
+    :root { color-scheme: dark; }
+    body { margin: auto; max-width: 72rem; padding: 24px 16px; color: #edf4ef; background: #111715; font: 15px/1.6 system-ui, 'Malgun Gothic', sans-serif; }
+    a { color: #a6edbb; }
+    table { width: 100%; border-collapse: collapse; text-align: left; }
+    th, td { padding: 9px 6px; border-bottom: 1px solid #34453d; }
+    img { display: block; max-width: 100%; height: auto; margin-block: 24px; border: 1px solid #34453d; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>DevTrace 소유자 대시보드</h1>
+    <p>Playwright로 로컬 Next.js 화면을 렌더링했습니다. 캡처에는 모의 Supabase의 예시 프로젝트와 기록이 들어 있습니다.</p>
+    <p><a href="../../../docs/design/devtrace-owner-dashboard.html">승인된 디자인 레퍼런스</a></p>
+    <table>
+      <thead><tr><th scope="col">메뉴</th><th scope="col">1440px</th><th scope="col">768px</th><th scope="col">375px</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">개요</th><td><a href="overview-desktop.png">데스크톱</a></td><td><a href="overview-tablet.png">태블릿</a></td><td><a href="overview-mobile.png">모바일</a></td></tr>
+        <tr><th scope="row">개요 · 전체 기록 보기</th><td><a href="records-desktop.png">데스크톱</a></td><td><a href="records-tablet.png">태블릿</a></td><td><a href="records-mobile.png">모바일</a></td></tr>
+        <tr><th scope="row">개발 일지</th><td><a href="devlogs-desktop.png">데스크톱</a></td><td><a href="devlogs-tablet.png">태블릿</a></td><td><a href="devlogs-mobile.png">모바일</a></td></tr>
+        <tr><th scope="row">커뮤니티</th><td><a href="community-desktop.png">데스크톱</a></td><td><a href="community-tablet.png">태블릿</a></td><td><a href="community-mobile.png">모바일</a></td></tr>
+        <tr><th scope="row">도구 연동</th><td><a href="tools-desktop.png">데스크톱</a></td><td><a href="tools-tablet.png">태블릿</a></td><td><a href="tools-mobile.png">모바일</a></td></tr>
+        <tr><th scope="row">프로젝트 설정</th><td><a href="settings-desktop.png">데스크톱</a></td><td><a href="settings-tablet.png">태블릿</a></td><td><a href="settings-mobile.png">모바일</a></td></tr>
+      </tbody>
+    </table>
+    <a href="overview-desktop.png"><img src="overview-desktop.png" alt="별빛 우체국 프로젝트의 데스크톱 개요 화면"></a>
+  </main>
+</body>
+</html>

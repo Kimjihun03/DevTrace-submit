@@ -1,0 +1,12 @@
+{
+  "name": "com.devtrace.editor",
+  "version": "0.1.0",
+  "displayName": "DevTrace Editor",
+  "unity": "6000.0",
+  "description": "Project-scoped development event collection for the Unity Editor.",
+  "dependencies": {
+    "com.unity.modules.imgui": "1.0.0",
+    "com.unity.modules.jsonserialize": "1.0.0",
+    "com.unity.modules.unitywebrequest": "1.0.0"
+  }
+}

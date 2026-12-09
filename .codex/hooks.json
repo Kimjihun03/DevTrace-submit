@@ -1,0 +1,17 @@
+{
+  "description": "DevTrace development activity",
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node integrations/ai/record-turn.mjs",
+            "timeout": 10,
+            "statusMessage": "DevTrace activity"
+          }
+        ]
+      }
+    ]
+  }
+}

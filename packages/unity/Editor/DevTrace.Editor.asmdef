@@ -1,0 +1,6 @@
+{
+  "name": "DevTrace.Editor",
+  "includePlatforms": [
+    "Editor"
+  ]
+}

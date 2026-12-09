@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DevTrace 인증 및 프로젝트 등록 화면 검토</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#111715;color:#edf4ef;font:16px/1.6 system-ui,sans-serif}
+  main{max-width:1160px;margin:auto;padding:30px 20px}
+  a{color:#a6edbb}
+  .screens{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px}
+  figure{margin:0}
+  figcaption{padding:8px 0}
+  img{display:block;width:100%;height:auto;border:1px solid #34453d;border-radius:8px}
+  table{border-collapse:collapse}
+  th,td{text-align:left;padding:7px 0;border-bottom:1px solid #34453d}
+  th:first-child,td:first-child{padding-right:20px}
+  td a{display:inline-block;margin-right:12px}
+</style>
+<main>
+  <h1>인증 및 프로젝트 등록</h1>
+  <p><a href="http://localhost:3000/auth/login">로컬 로그인</a> · <a href="http://localhost:3000/auth/signup">회원가입</a> · <a href="http://localhost:3000/projects/new">프로젝트 등록</a></p>
+  <h2>개발 Supabase에 연결한 화면</h2>
+  <div class="screens">
+    <figure><figcaption>데스크톱 1440px</figcaption><a href="actual-login-desktop.png"><img src="actual-login-desktop.png" alt="데스크톱 로그인 화면"></a></figure>
+    <figure><figcaption>태블릿 768px</figcaption><a href="actual-login-tablet.png"><img src="actual-login-tablet.png" alt="태블릿 로그인 화면"></a></figure>
+    <figure><figcaption>모바일 375px</figcaption><a href="actual-login-mobile.png"><img src="actual-login-mobile.png" alt="모바일 로그인 화면"></a></figure>
+  </div>
+  <table>
+    <thead><tr><th scope="col">너비</th><th scope="col">캡처</th></tr></thead>
+    <tbody>
+      <tr><td>1440px</td><td><a href="actual-signup-desktop.png">회원가입</a><a href="actual-expired-desktop.png">만료된 인증 링크</a><a href="actual-register-desktop.png">등록 기본값</a><a href="actual-cover-preview-desktop.png">대표 이미지 미리보기</a></td></tr>
+      <tr><td>768px</td><td><a href="actual-signup-tablet.png">회원가입</a><a href="actual-expired-tablet.png">만료된 인증 링크</a><a href="actual-register-tablet.png">등록 기본값</a></td></tr>
+      <tr><td>375px</td><td><a href="actual-signup-mobile.png">회원가입</a><a href="actual-expired-mobile.png">만료된 인증 링크</a><a href="actual-register-mobile.png">등록 기본값</a></td></tr>
+    </tbody>
+  </table>
+  <h2>Playwright 검증 데이터</h2>
+  <table>
+    <thead><tr><th scope="col">너비</th><th scope="col">캡처</th></tr></thead>
+    <tbody>
+      <tr><td>1440px</td><td><a href="simulation-email-confirmation-desktop.png">인증 메일 안내</a><a href="simulation-registration-desktop.png">공개 동의</a><a href="simulation-registration-demo-desktop.png">DEMO 등록</a></td></tr>
+      <tr><td>768px</td><td><a href="simulation-email-confirmation-tablet.png">인증 메일 안내</a><a href="simulation-registration-tablet.png">공개 동의</a><a href="simulation-registration-demo-tablet.png">DEMO 등록</a></td></tr>
+      <tr><td>375px</td><td><a href="simulation-email-confirmation-mobile.png">인증 메일 안내</a><a href="simulation-registration-mobile.png">공개 동의</a><a href="simulation-registration-demo-mobile.png">DEMO 등록</a></td></tr>
+    </tbody>
+  </table>
+</main>
+</html>

@@ -1,0 +1,42 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-width: 0;
+  border: 1px solid #34453d;
+  border-radius: 9px;
+  background: #151d19;
+  color: #edf4ef;
+  overflow: hidden;
+  transition: border-color .15s;
+}
+.card:not(.compact):hover { border-color: #83b797; text-decoration: none; }
+.card .cover { aspect-ratio: 16 / 9; flex: none; border-radius: 0; }
+.body { display: flex; flex: 1; flex-direction: column; padding: 17px; min-width: 0; overflow-wrap: anywhere; }
+.meta, .foot { display: flex; align-items: center; gap: 8px; font-size: 12px; color: #9baea3; }
+.genre { margin-inline-end: auto; text-overflow: ellipsis; overflow: hidden; white-space: nowrap; }
+.state, .demo { flex: none; }
+.state { color: #a6edbb; }
+.demo { padding: 2px 5px; border: 1px solid #52665a; border-radius: 4px; color: #edf4ef; }
+.title { margin: 8px 0 1px; font-size: 19px; font-weight: 700; line-height: 1.35; }
+.owner { font-size: 13px; color: #9baea3; }
+.description, .title, .owner { display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; }
+.description, .title { -webkit-line-clamp: 2; line-clamp: 2; }
+.owner { -webkit-line-clamp: 1; line-clamp: 1; }
+.description { margin: 10px 0; min-height: 2.9em; font-size: 14px; line-height: 1.45; }
+.foot { justify-content: space-between; flex-wrap: wrap; margin-top: auto; padding-top: 12px; border-top: 1px solid #34453d; }
+.compact { transition: transform .24s, border-color .24s, box-shadow .24s; }
+.compact:hover { text-decoration: none; }
+.compact .title { order: -1; margin: 0 0 5px; font-size: 18px; }
+.compact .owner { margin-top: 4px; }
+.compact .foot { border-top: 0; padding-top: 13px; }
+.compact .foot > span:first-child { color: #a6edbb; }
+.compact .cover img { transition: transform .25s ease-out; }
+@media (hover: hover) and (pointer: fine) {
+  .compact:hover { transform: translateY(-4px); border-color: #78b38a; box-shadow: 0 12px 28px #0003; }
+  .compact:hover .cover img { transform: scale(1.03); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .compact, .compact .cover img { transition: none; }
+  .compact:hover, .compact:hover .cover img { transform: none; }
+}

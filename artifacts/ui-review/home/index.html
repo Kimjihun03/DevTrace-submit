@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DevTrace 메인 화면 검토</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #111715; color: #edf4ef; font: 16px/1.55 system-ui,sans-serif; }
+  main { max-width: 1280px; margin: auto; padding: 30px 20px; }
+  a { color: #a6edbb; }
+  section { margin-block: 28px; }
+  .screens { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,260px),1fr)); gap: 16px; }
+  figure { margin: 0; }
+  figcaption { padding-block: 6px; }
+  img { display: block; width: 100%; height: auto; border: 1px solid #34453d; border-radius: 8px; }
+  th, td { text-align: left; padding: 6px 0; }
+  td a { display: inline-block; margin-right: 10px; }
+  td:first-child { padding-right: 20px; }
+</style>
+<main>
+  <h1>DevTrace 메인 화면 검토</h1>
+  <p><a href="http://localhost:3000/">로컬에서 홈과 스크롤 모션 확인</a></p>
+  <section>
+    <h2>개발 Supabase에 연결한 화면</h2>
+    <div class="screens">
+      <figure><figcaption>1440px · <a href="actual-signed-in-desktop.png">로그인</a></figcaption><a href="actual-guest-desktop.png"><img src="actual-guest-desktop.png" alt="데스크톱 비로그인 홈"></a></figure>
+      <figure><figcaption>768px · <a href="actual-signed-in-tablet.png">로그인</a></figcaption><a href="actual-guest-tablet.png"><img src="actual-guest-tablet.png" alt="태블릿 비로그인 홈"></a></figure>
+      <figure><figcaption>375px · <a href="actual-signed-in-mobile.png">로그인</a></figcaption><a href="actual-guest-mobile.png"><img src="actual-guest-mobile.png" alt="모바일 비로그인 홈"></a></figure>
+    </div>
+  </section>
+  <section>
+    <h2>Hero 등장 순서</h2>
+    <div class="screens">
+      <figure><figcaption>250ms</figcaption><a href="hero-250ms.png"><img src="hero-250ms.png" alt="Hero 첫 문구와 제목이 나타나는 단계"></a></figure>
+      <figure><figcaption>600ms</figcaption><a href="hero-600ms.png"><img src="hero-600ms.png" alt="타임라인 기록이 순차적으로 나타나는 단계"></a></figure>
+      <figure><figcaption>1,200ms</figcaption><a href="hero-1200ms.png"><img src="hero-1200ms.png" alt="Hero와 타임라인이 모두 표시된 상태"></a></figure>
+    </div>
+  </section>
+  <section>
+    <h2>Playwright 검증 데이터</h2>
+    <table>
+      <thead><tr><th scope="col">너비</th><th scope="col">캡처</th></tr></thead>
+      <tbody>
+        <tr><td>1440px</td><td><a href="simulation-guest-desktop.png">비로그인</a><a href="simulation-signed-in-desktop.png">로그인</a></td></tr>
+        <tr><td>768px</td><td><a href="simulation-guest-tablet.png">비로그인</a><a href="simulation-signed-in-tablet.png">로그인</a></td></tr>
+        <tr><td>375px</td><td><a href="simulation-guest-mobile.png">비로그인</a><a href="simulation-signed-in-mobile.png">로그인</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+</main>
+</html>

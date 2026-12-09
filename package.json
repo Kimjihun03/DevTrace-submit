@@ -1,0 +1,18 @@
+{
+  "name": "devtrace",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": ["apps/web"],
+  "engines": { "node": ">=24 <27" },
+  "scripts": {
+    "dev": "npm run dev --workspace @devtrace/web",
+    "build": "npm run build --workspace @devtrace/web",
+    "start": "npm run start --workspace @devtrace/web",
+    "lint": "npm run lint --workspace @devtrace/web",
+    "typecheck": "npm run typecheck --workspace @devtrace/web",
+    "cleanup:project-covers": "node scripts/cleanup-project-covers.mjs",
+    "test": "node tests/scaffold.test.mjs && node tests/validation.test.mjs && node tests/timeline.test.mjs && node tests/ai-devlog.test.mjs && node tests/ai-hook.test.mjs && node tests/project-cover.test.mjs",
+    "test:e2e": "npm.cmd run test:e2e --workspace @devtrace/web",
+    "test:e2e:install": "npm.cmd run test:e2e:install --workspace @devtrace/web"
+  }
+}
